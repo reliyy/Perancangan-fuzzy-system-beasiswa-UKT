@@ -87,41 +87,6 @@ Catatan:
 - Notebook membaca `data/beasiswa_ukt.xlsx` dan menulis ulang `gambar/*.png`, `hasil_beasiswa_ukt.csv`, serta `hasil_beasiswa_ukt.xlsx` menggunakan path relatif.
 - Notebook tidak membuat atau mengubah laporan DOCX/PDF.
 
-## Menjalankan Skrip Asli (Cadangan di `src/`)
-
-Skrip lama tetap berfungsi dan dijalankan dari folder proyek:
-
-```powershell
-# 1. Inferensi satu mahasiswa
-python src/beasiswa_ukt_fuzzy.py --ipk 3.64 --penghasilan 4.9
-
-# 2. Pemrosesan massal data Excel ke CSV
-python src/beasiswa_ukt_fuzzy.py --input data/beasiswa_ukt.xlsx --output hasil_beasiswa_ukt.csv
-
-# 3. Membuat ulang Excel dan CSV hasil
-python src/buat_excel.py
-
-# 4. Membuat ulang seluruh gambar (folder gambar/)
-python src/buat_gambar.py
-
-# 5. Menyusun ulang laporan DOCX
-python src/buat_laporan.py
-```
-
-Ekspor PDF dari DOCX menggunakan Microsoft Word melalui PowerShell (sesuaikan `$base` dengan folder proyek):
-
-```powershell
-$base = "C:\Users\zyog1\Documents\Code\fuzzy-beasiswa-ukt - Copy"
-$word = New-Object -ComObject Word.Application
-$word.Visible = $false
-$doc = $word.Documents.Open("$base\laporan_desain_fuzzy_beasiswa_ukt.docx", $false, $true)
-$doc.SaveAs2("$base\laporan_desain_fuzzy_beasiswa_ukt.pdf", 17)  # 17 = format PDF
-$doc.Close($false)
-$word.Quit()
-```
-
-Jika Word pernah tertutup tidak normal, tutup proses `WINWORD` yang tersisa sebelum menjalankan ekspor ulang (`Get-Process WINWORD -ErrorAction SilentlyContinue | Stop-Process -Force`), lalu jalankan `python -X utf8 src/buat_laporan.py` dan ekspor kembali.
-
 ## Ringkasan Desain
 
 **Variabel dan kategori fuzzy**
