@@ -1,0 +1,20 @@
+# Kebutuhan proyek Sistem Fuzzy Mamdani - Kelayakan Beasiswa UKT
+# Versi di bawah adalah versi yang diuji pada Python 3.14.
+
+# Inti analisis data dan visualisasi
+numpy==2.4.2
+pandas==3.0.3
+matplotlib==3.10.9
+openpyxl==3.1.5
+
+# Lingkungan Jupyter untuk menjalankan notebooks/main_project.ipynb
+ipykernel==7.2.0
+matplotlib-inline==0.2.1
+
+# Alat eksekusi notebook dari terminal (opsional bila memakai Jupyter/VS Code)
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.18.0
+
+# Dipakai hanya oleh skrip laporan lama di src/buat_laporan.py (opsional)
+python-docx==1.2.0
