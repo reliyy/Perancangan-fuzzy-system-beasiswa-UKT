@@ -11,14 +11,7 @@ fuzzy-beasiswa-ukt - Copy/
 ├── notebooks/
 │   └── main_project.ipynb          # Notebook utama (analisis, model fuzzy, evaluasi, kesimpulan)
 ├── data/
-│   └── beasiswa_ukt.xlsx           # Dataset 50 mahasiswa (M01–M50)
-├── src/                            # Cadangan skrip Python asli (tetap dapat dijalankan)
-│   ├── beasiswa_ukt_fuzzy.py       # Mesin inferensi fuzzy Mamdani + CLI
-│   ├── buat_gambar.py              # Pembuat 9 gambar
-│   ├── buat_excel.py               # Pembuat hasil Excel & CSV
-│   ├── buat_laporan.py             # Penyusun laporan DOCX
-│   ├── laporan_util.py
-│   └── laporan_bagian_a.py s.d. laporan_bagian_d.py
+│   └── beasiswa_ukt.xlsx           # Dataset 50 mahasiswa (M01–M50)  
 ├── gambar/                         # 9 gambar hasil (PNG)
 ├── hasil_beasiswa_ukt.xlsx         # Hasil 50 mahasiswa (sheet Hasil, Peringkat, Ringkasan)
 ├── hasil_beasiswa_ukt.csv          # Hasil 50 mahasiswa (CSV UTF-8)
